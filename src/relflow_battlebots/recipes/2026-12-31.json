@@ -1,0 +1,116 @@
+{
+  "small": {
+    "tier": "small",
+    "caps": {
+      "outer": 64,
+      "inner": 32
+    },
+    "execution": {
+      "batch_size": 64,
+      "duckdb_threads": 8,
+      "duckdb_memory_limit": "16GB",
+      "duckdb_spill_limit": "64GB"
+    },
+    "recipe": {
+      "d_model": 128,
+      "n_layers": 2,
+      "n_heads": 4,
+      "ffnx": 3,
+      "dropout": 0.32724,
+      "mask": 0.13285,
+      "branch_layers": 1,
+      "branch_heads": 4,
+      "branch_ffnx": 3,
+      "branch_dropout": 0.01916,
+      "branch_mask": 0.45837,
+      "branch_outputs": 4,
+      "decoder_heads": 4,
+      "decoder_ffnx": 3,
+      "history_mask": null,
+      "links": 1,
+      "overflow": "tail",
+      "bins": 48,
+      "passes": 20,
+      "learning_rate": 0.0004121,
+      "weight_decay": 0.0096047,
+      "gradient_clip_val": 0.3426897,
+      "ema_decay": 0.9920153
+    }
+  },
+  "medium": {
+    "tier": "medium",
+    "caps": {
+      "outer": 64,
+      "inner": 32
+    },
+    "execution": {
+      "batch_size": 512,
+      "duckdb_threads": 8,
+      "duckdb_memory_limit": "16GB",
+      "duckdb_spill_limit": "128GB"
+    },
+    "recipe": {
+      "d_model": 128,
+      "n_layers": 1,
+      "n_heads": 8,
+      "ffnx": 1,
+      "dropout": 0.1,
+      "mask": 0.13101,
+      "branch_layers": 1,
+      "branch_heads": 8,
+      "branch_ffnx": 1,
+      "branch_dropout": 0.02205,
+      "branch_mask": 0.1,
+      "branch_outputs": 1,
+      "decoder_heads": 8,
+      "decoder_ffnx": 1,
+      "history_mask": 0.0,
+      "links": 2,
+      "overflow": "random",
+      "bins": null,
+      "passes": 40,
+      "learning_rate": 0.0012,
+      "weight_decay": 2.0,
+      "gradient_clip_val": 0.26609,
+      "ema_decay": 0.9989316
+    }
+  },
+  "large": {
+    "tier": "large",
+    "caps": {
+      "outer": 64,
+      "inner": 32
+    },
+    "execution": {
+      "batch_size": 512,
+      "duckdb_threads": 8,
+      "duckdb_memory_limit": "32GB",
+      "duckdb_spill_limit": "256GB"
+    },
+    "recipe": {
+      "d_model": 128,
+      "n_layers": 1,
+      "n_heads": 8,
+      "ffnx": 3,
+      "dropout": 0.0,
+      "mask": 0.0,
+      "branch_layers": 1,
+      "branch_heads": 8,
+      "branch_ffnx": 3,
+      "branch_dropout": 0.0,
+      "branch_mask": 0.0,
+      "branch_outputs": 2,
+      "decoder_heads": 8,
+      "decoder_ffnx": 3,
+      "history_mask": 0.0,
+      "links": 2,
+      "overflow": "tail",
+      "bins": null,
+      "passes": 8,
+      "learning_rate": 0.00037707,
+      "weight_decay": 0.05,
+      "gradient_clip_val": 0.26609,
+      "ema_decay": 0.9989316
+    }
+  }
+}

@@ -63,7 +63,7 @@ def model(
         return rf.Branch(
             fields=fields,
             length=length,
-            overflow=recipe["overflow"],
+            overflow="tail",
             hide=recipe["branch_mask"],
             **shape,
         )

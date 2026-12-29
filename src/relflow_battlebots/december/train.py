@@ -31,8 +31,8 @@ class Stop:
     """When a fit ends."""
 
     patience: int = 6
-    least: float = 0.03
-    sure: float = 0.85
+    least: float = 0.04
+    sure: float = 0.8
 
 
 def watched_rows(path: Path) -> pa.Table:

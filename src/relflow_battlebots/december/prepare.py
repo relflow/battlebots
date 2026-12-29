@@ -60,8 +60,7 @@ class Records:
             structure = replace(
                 structure, target_kind="boolean" if binary else "number"
             )
-            if recipe["overflow"] == "tail":
-                structure = latest(structure, config["caps"])
+            structure = latest(structure, config["caps"])
             context.freeze()
             history = History.fit(
                 context,

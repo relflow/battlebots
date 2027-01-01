@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "relflow-battlebots"
-version = "0.1.1"
+version = "0.1.2"
 description = "relflow's models for RelArena"
 readme = "README.md"
 license = "Apache-2.0"
@@ -14,7 +14,7 @@ dependencies = ["relarena-core>=0.0.7", "duckdb>=1.5,<2"]
 
 [project.optional-dependencies]
 november = ["relflow[text]>=0.6,<0.7"]
-december = ["relflow>=0.8.0rc2,<0.9"]
+december = ["relflow==0.8.0rc2"]
 
 [project.urls]
 Repository = "https://github.com/relflow/battlebots"
